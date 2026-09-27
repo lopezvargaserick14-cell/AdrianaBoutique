@@ -16,13 +16,23 @@ export default function SEOTags({
   image = 'https://www.adrianabarrera.com/logo.png'
 }: SEOTagsProps) {
   const siteName = 'Adriana Barrera';
-  const fullTitle = `${title} | ${siteName}`;
+  
+  // Si el título es "Inicio", usamos un título más largo y optimizado para SEO (alrededor de 50-60 caracteres)
+  const isHome = title.toLowerCase() === 'inicio';
+  const fullTitle = isHome 
+    ? `Adriana Barrera | Ropa Pintada a Mano y Arte Usable` 
+    : `${title} | ${siteName}`;
 
   return (
     <Helmet>
       {/* Standard Metadata */}
       <title>{fullTitle}</title>
       <meta name="description" content={description} />
+      
+      {/* SEO Directives */}
+      <meta name="robots" content="index, follow" />
+      <meta name="publisher" content="Adriana Barrera" />
+      <meta name="author" content="Adriana Barrera" />
 
       {/* Open Graph / Facebook */}
       <meta property="og:type" content={type} />
