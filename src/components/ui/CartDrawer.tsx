@@ -1,7 +1,8 @@
-import { X, Trash2 } from 'lucide-react';
+import { X, Trash2, MessageCircle } from 'lucide-react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useCart } from '../../context/CartContext';
 import { getPrices } from '../../utils/currency';
+import { buildWhatsAppUrl } from '../../utils/whatsapp';
 
 interface CartDrawerProps {
   isOpen: boolean;
@@ -103,12 +104,29 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
               </div>
             </div>
 
+            <a
+              href={buildWhatsAppUrl(
+                `Hola Adriana, quiero confirmar mi pedido desde la bolsa web:\n\n${cart
+                  .map(
+                    (item) =>
+                      `• ${item.name} (Talla: ${item.selectedSize}, Cant: ${item.quantity}) - ${getPrices(item.price, item.formattedPrice, item.quantity).formattedCop}`
+                  )
+                  .join('\n')}\n\nTotal estimado: $ ${Math.round(subtotalCOP).toLocaleString('es-CO').replace(',', '.')} COP.\n¿Me ayudas a coordinar el pago y envío?`
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full bg-[#25D366] text-white hover:bg-[#1ebe5d] py-5 uppercase tracking-[0.25em] text-[11px] font-bold transition-all duration-300 shadow-lg flex items-center justify-center gap-3"
+            >
+              <MessageCircle size={17} />
+              Pedir por WhatsApp
+            </a>
+
             <button 
               onClick={() => {
                 onClose();
                 navigate('/checkout');
               }}
-              className="w-full bg-black text-white hover:bg-gray-800 py-6 uppercase tracking-[0.3em] text-[11px] font-bold transition-all duration-700 shadow-xl"
+              className="w-full bg-black text-white hover:bg-gray-800 py-5 uppercase tracking-[0.3em] text-[11px] font-bold transition-all duration-700 shadow-xl"
             >
               Finalizar Compra
             </button>

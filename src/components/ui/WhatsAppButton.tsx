@@ -1,19 +1,20 @@
 import { motion } from 'motion/react';
+import { buildWhatsAppUrl } from '../../utils/whatsapp';
 
 export default function WhatsAppButton() {
   return (
     <motion.a
-      href="https://wa.me/573102876527?text=Hola%2C%20vi%20tu%20p%C3%A1gina%20y%20me%20encantaron%20tus%20dise%C3%B1os.%20Quisiera%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tus%20prendas%20y%20obras%20de%20arte.%20%C2%BFMe%20podr%C3%ADas%20asesorar%3F"
+      href={buildWhatsAppUrl()}
       target="_blank"
       rel="noopener noreferrer"
       initial={{ scale: 0, opacity: 0 }}
       animate={{ scale: 1, opacity: 1 }}
       transition={{ delay: 1, type: 'spring', stiffness: 200, damping: 20 }}
       className="fixed bottom-6 right-6 md:bottom-10 md:right-10 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform z-50 group"
-      aria-label="Contactar por WhatsApp"
+      aria-label="Asesoría y pedidos por WhatsApp"
     >
       <span className="absolute right-16 bg-white text-black px-4 py-2 text-[10px] uppercase tracking-widest rounded shadow-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity whitespace-nowrap hidden md:block">
-        ¿Necesitas ayuda?
+        ¿Asesoría por WhatsApp?
       </span>
       <svg
         xmlns="http://www.w3.org/2000/svg"

@@ -1,18 +1,37 @@
-import { useParams, Link } from 'react-router-dom';
+import { useParams, Link, Navigate, useNavigate } from 'react-router-dom';
 import { PRODUCTS, Product } from '../data/products';
 import { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
 import SizeGuideModal from '../components/ui/SizeGuideModal';
 import { useCart } from '../context/CartContext';
-import { useNavigate } from 'react-router-dom';
 import { getPrices } from '../utils/currency';
 import ProductCard from '../components/ui/ProductCard';
 import ProductQuickView from '../components/ui/ProductQuickView';
-import { ArrowRight, Share2 } from 'lucide-react';
+import { ArrowRight, Share2, MessageCircle } from 'lucide-react';
 import SEOTags from '../components/seo/SEOTags';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
+
+const LEGACY_PRODUCT_MAP: Record<string, string> = {
+  a1: 'cuadro-de-colibri',
+  a2: 'obra-original-vuelo-en-azul',
+  a3: 'pavito-migratorio',
+  m1: 'vestido-guacamayas',
+  m3: 'blusa-lazo-corta',
+  m6: 'canasto-en-iraca',
+  m7: 'bluson-brisa-verde-pistacho',
+  m8: 'bluson-romantica',
+  m9: 'tunica-mariposa-endemica',
+  m10: 'encuentro',
+  m11: 'pantalon-en-lino-olan',
+  m12: 'blusa-lazo-corta-2',
+  m13: 'conjunto-en-lino',
+  m14: 'vestido-guacamayo-azul',
+  m15: 'vestido-largo-momotus',
+};
 
 export default function ProductPage() {
   const { id } = useParams<{ id: string }>();
+  const legacyTarget = id ? LEGACY_PRODUCT_MAP[id] : undefined;
   const product = PRODUCTS.find(p => p.id === id);
   const [selectedImage, setSelectedImage] = useState(0);
   const [selectedSize, setSelectedSize] = useState<string | null>(null);
@@ -81,9 +100,17 @@ export default function ProductPage() {
     return [...unsold, ...sold].slice(0, 4);
   })();
 
+  if (legacyTarget) {
+    return <Navigate to={`/producto/${legacyTarget}`} replace />;
+  }
+
   if (!product) {
     return (
       <div className="h-screen flex flex-col items-center justify-center bg-white">
+        <SEOTags
+          title="Producto no encontrado"
+          description="La pieza que buscas no está disponible. Explora nuestra colección de ropa pintada a mano en San Gil, Colombia."
+        />
         <h1 className="font-serif text-3xl mb-4">Producto no encontrado</h1>
         <Link to="/" className="border-b border-black pb-1 uppercase tracking-[0.2em] text-[10px]">
           Volver a la tienda
@@ -93,9 +120,73 @@ export default function ProductPage() {
   }
 
   const sizes = ['S', 'M', 'L', 'XL'];
+  const baseUrl = 'https://www.adrianabarrera.com';
+  const productUrl = `${baseUrl}/producto/${product.id}`;
+  const isEuroProduct = product.formattedPrice.includes('€');
+  const priceCurrency = isEuroProduct ? 'EUR' : 'COP';
+  const primaryImage = product.images[0].startsWith('http')
+    ? product.images[0]
+    : `${baseUrl}${product.images[0]}`;
+
+  const productSchemas = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: product.name,
+      image: product.images.map(img => (img.startsWith('http') ? img : `${baseUrl}${img}`)),
+      description: `${product.description} ${product.details.join('. ')}.`,
+      sku: product.id,
+      brand: {
+        '@type': 'Brand',
+        name: 'Adriana Barrera',
+      },
+      offers: {
+        '@type': 'Offer',
+        url: productUrl,
+        priceCurrency,
+        price: product.price,
+        availability: product.isSold
+          ? 'https://schema.org/OutOfStock'
+          : 'https://schema.org/InStock',
+        itemCondition: 'https://schema.org/NewCondition',
+        seller: {
+          '@type': 'Organization',
+          name: 'Adriana Barrera',
+        },
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${baseUrl}/` },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: product.category.charAt(0).toUpperCase() + product.category.slice(1),
+          item: `${baseUrl}/categoria/${product.category}`,
+        },
+        { '@type': 'ListItem', position: 3, name: product.name, item: productUrl },
+      ],
+    },
+  ];
+
+  const whatsappProductMessage = product.isSold
+    ? `Hola Adriana, vi la pieza "${product.name}" en tu web (${productUrl}) y aunque aparece vendida, me encantaría saber si puedes hacer una creación similar.`
+    : `Hola Adriana, me interesa "${product.name}" (${product.formattedPrice})${selectedSize && selectedSize !== 'N/A' ? ` en talla ${selectedSize}` : ''}. Link: ${productUrl}. ¿Está disponible?`;
+  const whatsappProductUrl = buildWhatsAppUrl(whatsappProductMessage);
 
   return (
-    <div className="pt-24 md:pt-32 pb-24 md:pb-40 px-0 md:px-12 max-w-[1400px] mx-auto bg-white min-h-screen">
+    <main className="pt-24 md:pt-32 pb-24 md:pb-40 px-0 md:px-12 max-w-[1400px] mx-auto bg-white min-h-screen">
+      <SEOTags
+        title={`${product.name} — Arte Pintado a Mano`}
+        description={`${product.name} (${product.isSold ? 'Pieza de archivo vendida' : product.formattedPrice}). ${product.description} Creaciones de autor en San Gil, Santander con envíos a toda Colombia.`}
+        type="product"
+        url={productUrl}
+        image={primaryImage}
+        keywords={`${product.name}, ropa pintada a mano, ${product.category} san gil, adriana barrera, creaciones de autor`}
+        jsonLd={productSchemas}
+      />
       {/* Breadcrumb mobile */}
       <div className="md:hidden px-6 py-4 flex gap-2 text-[10px] uppercase tracking-widest text-gray-400">
         <Link to="/">Inicio</Link> <span>/</span> <Link to={`/categoria/${product.category}`}>{product.category}</Link> <span>/</span> <span className="text-black">{product.name}</span>
@@ -274,11 +365,32 @@ export default function ProductPage() {
           {/* Add to Cart Actions */}
           <div className="space-y-4 mb-16">
             {product.isSold ? (
-              <div className="w-full bg-gray-100 text-gray-400 py-6 uppercase tracking-[0.3em] text-[11px] font-bold text-center border border-gray-200">
-                Pieza Vendida
+              <div className="space-y-3">
+                <div className="w-full bg-gray-100 text-gray-500 py-5 uppercase tracking-[0.3em] text-[11px] font-bold text-center border border-gray-200">
+                  Pieza Vendida
+                </div>
+                <a
+                  href={whatsappProductUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full bg-[#25D366] text-white hover:bg-[#1ebe5d] py-5 uppercase tracking-[0.22em] text-[11px] font-bold transition-all duration-300 shadow-lg flex items-center justify-center gap-3"
+                >
+                  <MessageCircle size={18} />
+                  Solicitar Diseño Similar por WhatsApp
+                </a>
               </div>
             ) : (
               <>
+                <a
+                  href={whatsappProductUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full bg-[#25D366] text-white hover:bg-[#1ebe5d] py-5 uppercase tracking-[0.25em] text-[11px] font-bold transition-all duration-300 shadow-lg flex items-center justify-center gap-3"
+                >
+                  <MessageCircle size={18} />
+                  Pedir / Consultar por WhatsApp
+                </a>
+
                 <button 
                   type="button"
                   onClick={(e) => {
@@ -290,7 +402,7 @@ export default function ProductPage() {
                     console.log("Acción: Añadir al carrito");
                     addToCart(product, selectedSize);
                   }}
-                  className="w-full bg-black text-white hover:bg-gray-800 py-6 uppercase tracking-[0.3em] text-[11px] font-bold transition-all duration-500 shadow-xl active:scale-[0.98] cursor-pointer"
+                  className="w-full bg-black text-white hover:bg-gray-800 py-5 uppercase tracking-[0.3em] text-[11px] font-bold transition-all duration-500 shadow-xl active:scale-[0.98] cursor-pointer"
                 >
                   Añadir a la Bolsa
                 </button>
@@ -307,7 +419,7 @@ export default function ProductPage() {
                       addToCart(product, selectedSize);
                       navigate('/checkout');
                     }}
-                    className="flex-1 border border-black text-black hover:bg-black hover:text-white py-6 uppercase tracking-[0.3em] text-[11px] font-bold transition-all duration-500 active:scale-[0.98] cursor-pointer"
+                    className="flex-1 border border-black text-black hover:bg-black hover:text-white py-5 uppercase tracking-[0.3em] text-[11px] font-bold transition-all duration-500 active:scale-[0.98] cursor-pointer"
                   >
                     Comprar Ahora
                   </button>
@@ -380,7 +492,7 @@ export default function ProductPage() {
         product={quickViewProduct} 
         onClose={() => setQuickViewProduct(null)} 
       />
-    </div>
+    </main>
   );
 }
 

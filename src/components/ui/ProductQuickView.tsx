@@ -1,7 +1,8 @@
 import { motion, AnimatePresence } from 'motion/react';
-import { X, ShoppingBag } from 'lucide-react';
+import { X, ShoppingBag, MessageCircle } from 'lucide-react';
 import { Product } from '../../data/products';
 import { Link } from 'react-router-dom';
+import { buildWhatsAppUrl } from '../../utils/whatsapp';
 
 interface ProductQuickViewProps {
   product: Product | null;
@@ -80,27 +81,30 @@ export default function ProductQuickView({ product, onClose }: ProductQuickViewP
               </div>
             </div>
 
-            <div className="flex flex-col gap-4 mt-8">
+            <div className="flex flex-col gap-3 mt-8">
+              <a
+                href={buildWhatsAppUrl(
+                  `Hola Adriana, me interesa "${product.name}" (${product.isSold ? 'para pedir una pieza similar' : product.formattedPrice}). Link: https://www.adrianabarrera.com/producto/${product.id}`
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full bg-[#25D366] text-white py-4 uppercase tracking-[0.2em] text-[10px] font-bold hover:bg-[#1ebe5d] transition-colors flex items-center justify-center gap-3"
+              >
+                <MessageCircle size={15} />
+                {product.isSold ? 'Pedir Diseño Similar por WhatsApp' : 'Consultar / Pedir por WhatsApp'}
+              </a>
               {product.isSold ? (
-                <div className="w-full bg-gray-100 text-gray-400 py-5 uppercase tracking-[0.2em] text-[10px] text-center border border-gray-200">
+                <div className="w-full bg-gray-100 text-gray-400 py-4 uppercase tracking-[0.2em] text-[10px] text-center border border-gray-200">
                   Pieza Vendida
                 </div>
               ) : (
                 <>
                   <button 
                     onClick={() => {
-                      const size = product.isOneSize ? 'Única' : product.hasSizes ? null : 'N/A';
-                      if (product.hasSizes && !product.isOneSize) {
-                        // Redirect to full page if multiple sizes needed
-                        onClose();
-                        window.location.href = `/producto/${product.id}`;
-                      } else {
-                        // Import useCart if needed or just redirect
-                        onClose();
-                        window.location.href = `/producto/${product.id}`;
-                      }
+                      onClose();
+                      window.location.href = `/producto/${product.id}`;
                     }}
-                    className="w-full bg-black text-white py-5 uppercase tracking-[0.2em] text-[10px] hover:bg-gray-800 transition-colors flex items-center justify-center gap-3 group"
+                    className="w-full bg-black text-white py-4 uppercase tracking-[0.2em] text-[10px] hover:bg-gray-800 transition-colors flex items-center justify-center gap-3 group"
                   >
                     <ShoppingBag size={14} className="group-hover:-translate-y-0.5 transition-transform" />
                     {product.hasSizes && !product.isOneSize ? 'Seleccionar Talla' : 'Añadir al carrito'}
@@ -110,7 +114,7 @@ export default function ProductQuickView({ product, onClose }: ProductQuickViewP
               <Link 
                 to={`/producto/${product.id}`}
                 onClick={onClose}
-                className="w-full border border-gray-200 text-black py-5 uppercase tracking-[0.2em] text-[10px] text-center hover:border-black transition-colors"
+                className="w-full border border-gray-200 text-black py-4 uppercase tracking-[0.2em] text-[10px] text-center hover:border-black transition-colors"
               >
                 Ver detalles completos
               </Link>

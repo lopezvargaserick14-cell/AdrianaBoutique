@@ -15,6 +15,8 @@ import CheckoutPage from './pages/CheckoutPage';
 import AboutPage from './pages/AboutPage';
 import ContactPage from './pages/ContactPage';
 import PrivacyPage from './pages/PrivacyPage';
+import JournalPage from './pages/JournalPage';
+import ArticlePage from './pages/ArticlePage';
 
 function AppContent() {
   const { isCartOpen, closeCart, openCart } = useCart();
@@ -34,6 +36,8 @@ function AppContent() {
           <Route path="/" element={<HomePage />} />
           <Route path="/categoria/:gender" element={<CategoryPage />} />
           <Route path="/producto/:id" element={<ProductPage />} />
+          <Route path="/diario" element={<JournalPage />} />
+          <Route path="/diario/:slug" element={<ArticlePage />} />
           <Route path="/checkout" element={<CheckoutPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />

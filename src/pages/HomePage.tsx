@@ -4,9 +4,10 @@ import { useState } from 'react';
 import { PRODUCTS, Product } from '../data/products';
 import ProductCard from '../components/ui/ProductCard';
 import ProductQuickView from '../components/ui/ProductQuickView';
-import { ArrowRight, Instagram } from 'lucide-react';
+import { ArrowRight, Instagram, MessageCircle } from 'lucide-react';
 import SEOTags from '../components/seo/SEOTags';
 import FAQSection from '../components/ui/FAQSection';
+import { buildWhatsAppUrl, INSTAGRAM_URL } from '../utils/whatsapp';
 
 export default function HomePage() {
   const [quickViewProduct, setQuickViewProduct] = useState<Product | null>(null);
@@ -29,7 +30,8 @@ export default function HomePage() {
     <main className="bg-white overflow-hidden">
       <SEOTags 
         title="Inicio" 
-        description="Explora la colección exclusiva de Adriana Barrera. Ropa y accesorios de moda pintados a mano. Cada prenda es una obra de arte original que combina moda y pintura."
+        description="Tienda oficial de Adriana Barrera en San Gil, Santander. Vestidos elegantes, blusas y ropa para mujer pintada a mano. Creaciones de autor con envío nacional."
+        keywords="Adriana Barrera, ropa pintada a mano, ropa san gil, vestidos san gil, ropa para mujer, vestidos elegantes para dama, creaciones de autor"
       />
       {/* Hero Section - High End Aesthetic */}
       <section className="relative h-[90vh] md:h-screen w-full flex items-center justify-center">
@@ -37,7 +39,10 @@ export default function HomePage() {
           <div className="w-full h-full overflow-hidden relative group">
              <img 
                src="/images/products/vestido-guacamayo-azul.jpeg"
-               alt="Vestido Guacamayo Azul - Portada Adriana Barrera"
+               alt="Vestido Guacamayo Azul pintado a mano en San Gil - Adriana Barrera"
+               fetchPriority="high"
+               loading="eager"
+               decoding="async"
                className="w-full h-full object-cover object-[center_25%] absolute inset-0 filter brightness-[0.88] contrast-[1.08] saturate-[1.1]"
              />
 
@@ -52,8 +57,8 @@ export default function HomePage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
           >
-            <span className="text-white/80 uppercase tracking-[0.4em] text-[10px] md:text-[12px] mb-6 block font-light">
-              Nueva Colección 2026
+            <span className="text-white/85 uppercase tracking-[0.4em] text-[10px] md:text-[12px] mb-6 block font-light">
+              San Gil, Santander · Nueva Colección 2026
             </span>
             <h1 className="text-white font-serif text-6xl md:text-8xl lg:text-9xl mb-12 tracking-tight leading-none">
               Arte aplicado <br/> a la <span className="italic">vida</span>
@@ -96,18 +101,29 @@ export default function HomePage() {
           transition={{ duration: 1 }}
         >
           <h2 className="font-serif text-3xl md:text-5xl text-black mb-12 leading-[1.2]">
-            Entre la fauna y la flora colombiana
+            Creaciones de autor pintadas a mano en San Gil, Colombia
           </h2>
           <div className="w-12 h-[1px] bg-black mx-auto mb-12"></div>
           <p className="text-gray-500 font-light leading-loose text-base md:text-lg max-w-2xl mx-auto mb-10">
-            Adriana Barrera es una artista y diseñadora que ha creado del arte un estilo de vida, haciendo de cada pieza elaborada una obra divina con la que puedes conectar en diferentes escenarios de tu vida. Desde nuestros exclusivos <Link to="/categoria/vestidos" className="text-black border-b border-black hover:text-gray-400 hover:border-gray-400 transition-colors">vestidos pintados</Link> hasta nuestras piezas para <Link to="/categoria/hogar" className="text-black border-b border-black hover:text-gray-400 hover:border-gray-400 transition-colors">el hogar</Link>, la naturaleza es siempre nuestra fuente de inspiración.
+            Adriana Barrera es una artista y diseñadora de Santander que ha convertido la naturaleza colombiana en arte wearable. En nuestra boutique de ropa para mujer en San Gil encontrarás desde <Link to="/categoria/vestidos" className="text-black border-b border-black hover:text-gray-400 hover:border-gray-400 transition-colors">vestidos elegantes pintados a mano</Link> y <Link to="/categoria/blusas" className="text-black border-b border-black hover:text-gray-400 hover:border-gray-400 transition-colors">blusas en lino olán</Link> hasta canastos en iraca para <Link to="/categoria/hogar" className="text-black border-b border-black hover:text-gray-400 hover:border-gray-400 transition-colors">el hogar</Link>, con envíos a toda Colombia.
           </p>
-          <Link
-            to="/categoria/mujer"
-            className="inline-block bg-black text-white px-10 py-4 uppercase tracking-[0.2em] text-[10px] hover:bg-gray-800 transition-all shadow-lg"
-          >
-            Explora Nuestras Colecciones
-          </Link>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <Link
+              to="/categoria/mujer"
+              className="inline-block bg-black text-white px-10 py-4 uppercase tracking-[0.2em] text-[10px] hover:bg-gray-800 transition-all shadow-lg"
+            >
+              Explora Nuestras Colecciones
+            </Link>
+            <a
+              href={buildWhatsAppUrl('Hola Adriana, quiero recibir asesoría para elegir una prenda o vestido pintado a mano.')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-3 border border-black text-black px-8 py-4 uppercase tracking-[0.2em] text-[10px] hover:bg-[#25D366] hover:border-[#25D366] hover:text-white transition-all"
+            >
+              <MessageCircle size={15} />
+              Asesoría por WhatsApp
+            </a>
+          </div>
         </motion.div>
       </section>
 
@@ -322,7 +338,7 @@ export default function HomePage() {
                   Ver Galería Completa
                 </Link>
                 <a 
-                  href="https://www.instagram.com/adriana.barrera_/" 
+                  href={INSTAGRAM_URL} 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 bg-[#fdfaf3] border border-[#f3e5ab] text-black px-8 py-3 rounded-full hover:bg-black hover:text-white transition-all duration-500 group"
@@ -361,12 +377,47 @@ export default function HomePage() {
               Técnica y <br/> Tradición
             </h2>
             <p className="text-gray-500 font-light leading-loose text-base">
-              Nuestros artesanos mezclan técnicas ancestrales con pigmentos modernos para asegurar que cada prenda no solo sea una obra de arte, sino que soporte el desgaste del tiempo. Cada trazo es irrepetible.
+              Nuestros artesanos mezclan técnicas ancestrales con pigmentos textiles modernos para asegurar que cada prenda no solo sea una obra de arte, sino que soporte el uso y el paso del tiempo. Cada trazo es irrepetible.
             </p>
-            <button className="bg-black text-white px-12 py-5 uppercase tracking-[0.2em] text-[10px] hover:bg-gray-800 transition-all">
-              Descubre el Proceso
-            </button>
+            <div className="flex flex-wrap gap-4">
+              <Link
+                to="/diario/guia-cuidado-ropa-pintada-a-mano-lino-denim"
+                className="bg-black text-white px-10 py-5 uppercase tracking-[0.2em] text-[10px] hover:bg-gray-800 transition-all"
+              >
+                Descubre el Proceso
+              </Link>
+              <Link
+                to="/diario"
+                className="border border-black text-black px-8 py-5 uppercase tracking-[0.2em] text-[10px] hover:bg-black hover:text-white transition-all"
+              >
+                Leer Diario Editorial
+              </Link>
+            </div>
           </div>
+        </div>
+      </section>
+
+      {/* WhatsApp Concierge Banner */}
+      <section className="py-20 px-6 bg-[#fcfcfc] border-t border-gray-100">
+        <div className="max-w-4xl mx-auto text-center">
+          <span className="uppercase tracking-[0.3em] text-[10px] text-gray-400 block mb-4">
+            Atención Directa · San Gil, Santander & Envíos Internacionales
+          </span>
+          <h2 className="font-serif text-3xl md:text-5xl text-black mb-6">
+            ¿Buscas un vestido único o asesoría de talla?
+          </h2>
+          <p className="text-gray-500 font-light max-w-2xl mx-auto mb-10 leading-relaxed">
+            Conversa directamente con nuestro taller por WhatsApp. Te ayudamos a elegir tu pieza ideal, verificar medidas exactas o coordinar tu envío en San Gil, Colombia y el mundo.
+          </p>
+          <a
+            href={buildWhatsAppUrl('Hola Adriana, vi tu catálogo en la página y quiero recibir asesoría personalizada para comprar una pieza.')}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 bg-[#25D366] text-white px-12 py-5 uppercase tracking-[0.22em] text-[11px] font-bold hover:bg-[#1ebe5d] transition-all shadow-lg"
+          >
+            <MessageCircle size={18} />
+            Hablar por WhatsApp Ahora
+          </a>
         </div>
       </section>
 

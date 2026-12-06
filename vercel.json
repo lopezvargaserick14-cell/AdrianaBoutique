@@ -10,10 +10,29 @@
       ]
     }
   ],
+  "redirects": [
+    { "source": "/producto/a1", "destination": "/producto/cuadro-de-colibri", "permanent": true },
+    { "source": "/producto/a2", "destination": "/producto/obra-original-vuelo-en-azul", "permanent": true },
+    { "source": "/producto/a3", "destination": "/producto/pavito-migratorio", "permanent": true },
+    { "source": "/producto/m1", "destination": "/producto/vestido-guacamayas", "permanent": true },
+    { "source": "/producto/m3", "destination": "/producto/blusa-lazo-corta", "permanent": true },
+    { "source": "/producto/m6", "destination": "/producto/canasto-en-iraca", "permanent": true },
+    { "source": "/producto/m7", "destination": "/producto/bluson-brisa-verde-pistacho", "permanent": true },
+    { "source": "/producto/m8", "destination": "/producto/bluson-romantica", "permanent": true },
+    { "source": "/producto/m9", "destination": "/producto/tunica-mariposa-endemica", "permanent": true },
+    { "source": "/producto/m10", "destination": "/producto/encuentro", "permanent": true },
+    { "source": "/producto/m11", "destination": "/producto/pantalon-en-lino-olan", "permanent": true },
+    { "source": "/producto/m12", "destination": "/producto/blusa-lazo-corta-2", "permanent": true },
+    { "source": "/producto/m13", "destination": "/producto/conjunto-en-lino", "permanent": true },
+    { "source": "/producto/m14", "destination": "/producto/vestido-guacamayo-azul", "permanent": true },
+    { "source": "/producto/m15", "destination": "/producto/vestido-largo-momotus", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/", "destination": "/index.html" },
     { "source": "/categoria/(.*)", "destination": "/index.html" },
     { "source": "/producto/(.*)", "destination": "/index.html" },
+    { "source": "/diario", "destination": "/index.html" },
+    { "source": "/diario/(.*)", "destination": "/index.html" },
     { "source": "/checkout", "destination": "/index.html" },
     { "source": "/about", "destination": "/index.html" },
     { "source": "/contact", "destination": "/index.html" },

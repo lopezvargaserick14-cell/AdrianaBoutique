@@ -98,6 +98,10 @@ export default function Navbar({ onOpenCart, onOpenSearch, onOpenProfile }: Navb
                 </div>
               </div>
 
+              <div className="py-4 -my-4">
+                <Link to="/diario" className="hover:opacity-50 transition-opacity whitespace-nowrap">Diario</Link>
+              </div>
+
             </div>
           </div>
 
@@ -168,6 +172,10 @@ export default function Navbar({ onOpenCart, onOpenSearch, onOpenProfile }: Navb
                  <Link to="/categoria/acuarela" onClick={() => setIsMenuOpen(false)} className="text-gray-600">Acuarela</Link>
                  <Link to="/categoria/acrilico" onClick={() => setIsMenuOpen(false)} className="text-gray-600">Acrílico</Link>
                </div>
+             </div>
+
+             <div className="flex flex-col gap-4 mt-2">
+               <Link to="/diario" onClick={() => setIsMenuOpen(false)} className="hover:text-gray-500 font-normal">Diario Editorial</Link>
              </div>
 
              <div className="w-full h-px bg-gray-100 my-4"></div>

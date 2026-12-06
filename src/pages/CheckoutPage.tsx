@@ -2,9 +2,10 @@ import { useState, useEffect, useRef } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 import { PayPalScriptProvider, PayPalButtons } from '@paypal/react-paypal-js';
-import { CheckCircle, ArrowLeft, CreditCard, Building2, Wallet } from 'lucide-react';
+import { CheckCircle, ArrowLeft, CreditCard, Building2, Wallet, MessageCircle } from 'lucide-react';
 import { getPrices } from '../utils/currency';
 import SEOTags from '../components/seo/SEOTags';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 
 const WOMPI_PUBLIC_KEY = import.meta.env.VITE_WOMPI_PUBLIC_KEY || '';
 const PAYPAL_CLIENT_ID = import.meta.env.VITE_PAYPAL_CLIENT_ID || 'test';
@@ -56,6 +57,18 @@ export default function CheckoutPage() {
     clearCart();
     setStep('success');
   };
+
+  const whatsappCheckoutUrl = buildWhatsAppUrl(
+    `Hola Adriana, quiero finalizar mi pedido:\n\n` +
+      cart
+        .map(
+          (item) =>
+            `• ${item.name} (Talla: ${item.selectedSize}, Cant: ${item.quantity}) - ${getPrices(item.price, item.formattedPrice, item.quantity).formattedCop}`
+        )
+        .join('\n') +
+      `\n\nTotal: $ ${Math.round(subtotalCOP).toLocaleString('es-CO').replace(',', '.')} COP` +
+      (formData.name ? `\n\nDatos de envío:\nNombre: ${formData.name} ${formData.lastName}\nTel: ${formData.phone}\nCiudad: ${formData.city}\nDirección: ${formData.address}\nEmail: ${formData.email}` : '')
+  );
 
   if (cart.length === 0 && step !== 'success') {
     return (
@@ -122,18 +135,29 @@ export default function CheckoutPage() {
                   <input name="city" onChange={handleFormChange} value={formData.city} type="text" placeholder="Ciudad" required className="w-full border-b border-gray-200 py-3 text-sm focus:outline-none focus:border-black transition-colors" />
                   <input type="text" placeholder="País / Región" defaultValue="Colombia" className="w-full border-b border-gray-200 py-3 text-sm focus:outline-none focus:border-black transition-colors" />
                 </div>
-                <button
-                  onClick={() => {
-                    if (!formData.name || !formData.email || !formData.address) {
-                      alert('Por favor completa todos los campos requeridos.');
-                      return;
-                    }
-                    setStep('payment');
-                  }}
-                  className="mt-8 bg-black text-white hover:bg-gray-800 px-12 py-5 uppercase tracking-[0.3em] text-[10px] font-bold transition-all shadow-xl"
-                >
-                  Continuar al Pago
-                </button>
+                <div className="mt-8 flex flex-col sm:flex-row gap-4">
+                  <a
+                    href={whatsappCheckoutUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-[#25D366] text-white hover:bg-[#1ebe5d] px-10 py-5 uppercase tracking-[0.25em] text-[10px] font-bold transition-all shadow-lg flex items-center justify-center gap-3"
+                  >
+                    <MessageCircle size={16} />
+                    Finalizar Pedido por WhatsApp
+                  </a>
+                  <button
+                    onClick={() => {
+                      if (!formData.name || !formData.email || !formData.address) {
+                        alert('Por favor completa todos los campos requeridos.');
+                        return;
+                      }
+                      setStep('payment');
+                    }}
+                    className="bg-black text-white hover:bg-gray-800 px-10 py-5 uppercase tracking-[0.3em] text-[10px] font-bold transition-all shadow-xl"
+                  >
+                    Continuar al Pago Online
+                  </button>
+                </div>
               </div>
             )}
 
@@ -142,11 +166,28 @@ export default function CheckoutPage() {
               <div className="animate-in fade-in slide-in-from-bottom-4 duration-500 space-y-8">
                 <h2 className="text-sm uppercase tracking-[0.15em] font-medium">Método de Pago</h2>
 
+                {/* Direct WhatsApp Option */}
+                <div className="bg-[#f8fcf9] border border-[#25D366]/40 p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                  <div>
+                    <p className="text-sm font-medium text-black">Pago directo y coordinación por WhatsApp</p>
+                    <p className="text-xs text-gray-500 mt-1">Recibe confirmación inmediata, enlace de pago o transferencia (Nequi / Bancolombia) y guía de envío.</p>
+                  </div>
+                  <a
+                    href={whatsappCheckoutUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-[#25D366] text-white hover:bg-[#1ebe5d] px-6 py-4 uppercase tracking-[0.2em] text-[10px] font-bold transition-colors flex items-center gap-2 flex-shrink-0"
+                  >
+                    <MessageCircle size={15} />
+                    Enviar a WhatsApp
+                  </a>
+                </div>
+
                 {/* WOMPI NOT CONFIGURED WARNING */}
                 {(!WOMPI_PUBLIC_KEY || WOMPI_PUBLIC_KEY.includes('REEMPLAZA')) && (
                   <div className="bg-amber-50 border border-amber-200 p-6 text-sm text-amber-800 rounded">
-                    <p className="font-bold mb-2">⚙️ Wompi aún no configurado</p>
-                    <p className="font-light">Para activar PSE y Tarjeta, crea tu cuenta en <a href="https://comercios.wompi.co" target="_blank" rel="noopener noreferrer" className="underline">comercios.wompi.co</a> y añade tu clave pública en las variables de entorno de Netlify.</p>
+                    <p className="font-bold mb-1">Pago en línea con tarjeta en configuración</p>
+                    <p className="font-light">Mientras habilitamos la pasarela automática, puedes completar tu compra al instante haciendo clic en <strong>Enviar a WhatsApp</strong>.</p>
                   </div>
                 )}
 
@@ -193,7 +234,7 @@ export default function CheckoutPage() {
                 {(paymentMethod === 'card' || paymentMethod === 'pse') && (
                   <div className="mt-6">
                     {WOMPI_PUBLIC_KEY && !WOMPI_PUBLIC_KEY.includes('REEMPLAZA') ? (
-                      <div ref={wompiRef} className="min-h-[60px]" />
+                      <form ref={wompiFormRef} className="min-h-[60px]" />
                     ) : (
                       <button className="w-full bg-gray-200 text-gray-400 py-5 uppercase tracking-[0.3em] text-[10px] font-bold cursor-not-allowed">
                         Pagar con {paymentMethod === 'pse' ? 'PSE' : 'Tarjeta'} — Configura Wompi primero
