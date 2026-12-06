@@ -1,6 +1,130 @@
 {
-  "generatedAt": "2026-12-06T02:49:52.241Z",
+  "generatedAt": "2026-12-06T17:36:31.352Z",
   "products": [
+    {
+      "id": "vestido-largo-corte-princesa-arena",
+      "name": "Vestido Largo Corte Princesa Arena",
+      "price": 350000,
+      "formattedPrice": "$ 350.000",
+      "category": "mujer",
+      "subcategory": "vestidos",
+      "images": [
+        "/images/products/vestido-largo-arena-1.jpg",
+        "/images/products/vestido-largo-arena-2.jpg",
+        "/images/products/vestido-largo-arena-3.jpg"
+      ],
+      "description": "Vestido largo elegante para dama con corte princesa en Lino Olán color arena, pintado a mano con acrílico de tela y pincel. Resalta la belleza de la feminidad con tonos suaves y delicados que transmiten sutileza y contemplación. Creación de autor hecha en San Gil, Santander.",
+      "details": [
+        "Material: Lino Olán color arena",
+        "Corte: Corte princesa largo",
+        "Técnica: Pintura acrílica de tela con pincel",
+        "Talla: S",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "S"
+      ]
+    },
+    {
+      "id": "vestido-palo-de-rosa",
+      "name": "Vestido Palo de Rosa en Lino Olán",
+      "price": 250000,
+      "formattedPrice": "$ 250.000",
+      "category": "mujer",
+      "subcategory": "vestidos",
+      "images": [
+        "/images/products/vestido-palo-de-rosa.jpg"
+      ],
+      "description": "Vestido palo de rosa confeccionado en Lino Olán con pintura artesanal en la parte inferior de la falda y en el pecho, elaborada con acrílico de tela y pincel. Pieza única de autor diseñada en San Gil, Santander con envíos a toda Colombia.",
+      "details": [
+        "Material: Lino Olán color palo de rosa",
+        "Detalle: Pintura a mano en pecho y falda",
+        "Técnica: Pintura acrílica de tela con pincel",
+        "Talla: L",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "L"
+      ]
+    },
+    {
+      "id": "vestido-corto-chambray",
+      "name": "Vestido Corto en Chambray — Colibríes",
+      "price": 210000,
+      "formattedPrice": "$ 210.000",
+      "category": "mujer",
+      "subcategory": "vestidos",
+      "images": [
+        "/images/products/vestido-corto-chambray.jpeg"
+      ],
+      "description": "Vestido corto en chambray pintado a mano con acrílico de tela y pincel en San Gil, Santander. Inspirado en los colibríes de nuestro territorio y en el claro cielo azul de la cordillera colombiana. Creación de autor fresca y exclusiva.",
+      "details": [
+        "Material: Chambray",
+        "Técnica: Pintura en acrílico de tela con pincel",
+        "Talla: M",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "M"
+      ]
+    },
+    {
+      "id": "blusa-tira-gruesa-lino-arena",
+      "name": "Blusa Tira Gruesa en Lino Olán Arena",
+      "price": 130000,
+      "formattedPrice": "$ 130.000",
+      "category": "mujer",
+      "subcategory": "blusas",
+      "images": [
+        "/images/products/blusa-tira-lino-arena.png"
+      ],
+      "description": "Blusa de tira gruesa con corredera confeccionada en Lino Olán color arena y pintada a mano con pincel y acrílico de tela. Prenda fresca, artesanal y exclusiva diseñada por Adriana Barrera en San Gil, Santander.",
+      "details": [
+        "Material: Lino Olán color arena",
+        "Diseño: Tira gruesa con corredera",
+        "Técnica: Pintura acrílica de tela con pincel",
+        "Talla: M"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "M"
+      ]
+    },
+    {
+      "id": "vestido-lino-olan-bordado",
+      "name": "Vestido en Lino Olán Bordado",
+      "price": 0,
+      "formattedPrice": "Consultar por WhatsApp",
+      "category": "mujer",
+      "subcategory": "vestidos",
+      "images": [
+        "/images/products/vestido-lino-bordado-1.jpg",
+        "/images/products/vestido-lino-bordado-2.jpg",
+        "/images/products/vestido-lino-bordado-3.jpg",
+        "/images/products/vestido-lino-bordado-4.jpg"
+      ],
+      "description": "Vestido en Lino Olán bordado con tejido en los bordes de los cortes de la falda, pintado a mano con acrílico de tela y pincel. Inspirado en la primavera infinita de las montañas santandereanas. Creación de autor única.",
+      "details": [
+        "Material: Lino Olán bordado",
+        "Detalle: Tejido en bordes de los cortes de la falda",
+        "Técnica: Pintura acrílica de tela con pincel",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": false
+    },
     {
       "id": "canasto-doble-tejido-iraca",
       "name": "Canasto en Doble Tejido en Iraca",

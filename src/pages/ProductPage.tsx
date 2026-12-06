@@ -240,11 +240,15 @@ export default function ProductPage() {
           <div className="flex flex-col gap-1 mb-12">
             <div className="flex items-center gap-4">
               <span className={`text-2xl md:text-3xl font-light ${product.isSold ? 'text-red-600 font-bold tracking-widest uppercase' : 'text-gray-900'}`}>
-                {product.isSold ? 'Vendido' : getPrices(product.price, product.formattedPrice).formattedCop}
+                {product.isSold
+                  ? 'Vendido'
+                  : product.price > 0
+                    ? getPrices(product.price, product.formattedPrice).formattedCop
+                    : product.formattedPrice}
               </span>
               {!product.isSold && <div className="h-px flex-1 bg-gray-100"></div>}
             </div>
-            {!product.isSold && (
+            {!product.isSold && product.price > 0 && (
               <span className="text-sm text-gray-400 font-light ml-1">
                 (Aprox. {getPrices(product.price, product.formattedPrice).formattedEur})
               </span>
@@ -391,48 +395,52 @@ export default function ProductPage() {
                   Pedir / Consultar por WhatsApp
                 </a>
 
-                <button 
-                  type="button"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    if (!selectedSize) {
-                      alert("Por favor, selecciona una talla antes de añadir a la bolsa.");
-                      return;
-                    }
-                    console.log("Acción: Añadir al carrito");
-                    addToCart(product, selectedSize);
-                  }}
-                  className="w-full bg-black text-white hover:bg-gray-800 py-5 uppercase tracking-[0.3em] text-[11px] font-bold transition-all duration-500 shadow-xl active:scale-[0.98] cursor-pointer"
-                >
-                  Añadir a la Bolsa
-                </button>
-                
-                <div className="flex gap-4">
-                  <button 
-                    type="button"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      if (!selectedSize) {
-                        alert("Por favor, selecciona una talla antes de comprar.");
-                        return;
-                      }
-                      addToCart(product, selectedSize);
-                      navigate('/checkout');
-                    }}
-                    className="flex-1 border border-black text-black hover:bg-black hover:text-white py-5 uppercase tracking-[0.3em] text-[11px] font-bold transition-all duration-500 active:scale-[0.98] cursor-pointer"
-                  >
-                    Comprar Ahora
-                  </button>
-                  
-                  <button 
-                    type="button"
-                    onClick={handleShare}
-                    className="px-6 border border-gray-200 text-gray-500 hover:text-black hover:border-black flex items-center justify-center transition-colors"
-                    title="Compartir"
-                  >
-                    <Share2 size={20} strokeWidth={1.5} />
-                  </button>
-                </div>
+                {product.price > 0 && (
+                  <>
+                    <button 
+                      type="button"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        if (!selectedSize) {
+                          alert("Por favor, selecciona una talla antes de añadir a la bolsa.");
+                          return;
+                        }
+                        console.log("Acción: Añadir al carrito");
+                        addToCart(product, selectedSize);
+                      }}
+                      className="w-full bg-black text-white hover:bg-gray-800 py-5 uppercase tracking-[0.3em] text-[11px] font-bold transition-all duration-500 shadow-xl active:scale-[0.98] cursor-pointer"
+                    >
+                      Añadir a la Bolsa
+                    </button>
+                    
+                    <div className="flex gap-4">
+                      <button 
+                        type="button"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          if (!selectedSize) {
+                            alert("Por favor, selecciona una talla antes de comprar.");
+                            return;
+                          }
+                          addToCart(product, selectedSize);
+                          navigate('/checkout');
+                        }}
+                        className="flex-1 border border-black text-black hover:bg-black hover:text-white py-5 uppercase tracking-[0.3em] text-[11px] font-bold transition-all duration-500 active:scale-[0.98] cursor-pointer"
+                      >
+                        Comprar Ahora
+                      </button>
+                      
+                      <button 
+                        type="button"
+                        onClick={handleShare}
+                        className="px-6 border border-gray-200 text-gray-500 hover:text-black hover:border-black flex items-center justify-center transition-colors"
+                        title="Compartir"
+                      >
+                        <Share2 size={20} strokeWidth={1.5} />
+                      </button>
+                    </div>
+                  </>
+                )}
               </>
             )}
           </div>
