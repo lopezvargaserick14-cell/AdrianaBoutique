@@ -38,8 +38,8 @@ export default function HomePage() {
         <div className="absolute inset-0 z-0 p-4 md:p-8 pt-[90px] md:pt-[110px]">
           <div className="w-full h-full overflow-hidden relative group">
              <img 
-               src="/images/products/vestido-guacamayo-azul.jpeg"
-               alt="Vestido Guacamayo Azul pintado a mano en San Gil - Adriana Barrera"
+               src="/images/products/vestido-principal-1.png"
+               alt="Vestido Reina de la Naturaleza pintado a mano en San Gil - Portada Adriana Barrera"
                fetchPriority="high"
                loading="eager"
                decoding="async"

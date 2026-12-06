@@ -215,6 +215,7 @@ export const PRODUCTS: Product[] = [
     category: 'mujer',
     subcategory: 'vestidos',
     images: [
+      '/images/products/vestido-principal-1.png',
       '/images/products/vestido-reina-naturaleza-1.jpeg',
       '/images/products/vestido-reina-naturaleza-2.jpeg',
       '/images/products/vestido-reina-naturaleza-3.jpeg'

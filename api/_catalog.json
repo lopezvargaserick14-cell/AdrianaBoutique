@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:26:56.553Z",
+  "generatedAt": "2026-12-06T21:07:01.830Z",
   "products": [
     {
       "id": "vestido-verde-oliva-mariposa",
@@ -283,6 +283,7 @@
       "category": "mujer",
       "subcategory": "vestidos",
       "images": [
+        "/images/products/vestido-principal-1.png",
         "/images/products/vestido-reina-naturaleza-1.jpeg",
         "/images/products/vestido-reina-naturaleza-2.jpeg",
         "/images/products/vestido-reina-naturaleza-3.jpeg"
