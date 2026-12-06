@@ -256,6 +256,22 @@ for (const r of staticRoutes) {
   );
 }
 
+// 4. Write catalog JSON for api/markdown.js (serverless GEO Markdown negotiation)
+const apiCatalogPath = path.resolve(process.cwd(), 'api', '_catalog.json');
+fs.writeFileSync(
+  apiCatalogPath,
+  JSON.stringify(
+    {
+      generatedAt: new Date().toISOString(),
+      products: PRODUCTS,
+      articles: ARTICLES,
+    },
+    null,
+    2
+  ),
+  'utf8'
+);
+
 console.log(
   `Prerendered ${PRODUCTS.length} product pages, ${ARTICLES.length + 1} journal pages, and ${staticRoutes.length} category/trust pages.`
 );

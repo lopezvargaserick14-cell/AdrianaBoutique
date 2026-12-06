@@ -1,0 +1,743 @@
+{
+  "generatedAt": "2026-12-06T02:49:52.241Z",
+  "products": [
+    {
+      "id": "canasto-doble-tejido-iraca",
+      "name": "Canasto en Doble Tejido en Iraca",
+      "price": 90000,
+      "formattedPrice": "$ 90.000",
+      "category": "hogar",
+      "subcategory": "canastos",
+      "images": [
+        "/images/products/canasto-doble-tejido.jpeg"
+      ],
+      "description": "Canasto en doble tejido en Iraca con zócalo en croché color celeste y borlas de colores.",
+      "details": [
+        "Dimensiones: 23 cm de alto x 26 cm de ancho",
+        "Material: Iraca y croché",
+        "Hecho a mano"
+      ],
+      "isNew": true,
+      "isOneSize": true,
+      "hasSizes": false
+    },
+    {
+      "id": "oleo-setophaga-ruticilla",
+      "name": "Óleo sobre lienzo - Setophaga ruticilla",
+      "price": 100000,
+      "formattedPrice": "$ 100.000",
+      "category": "arte",
+      "subcategory": "oleo",
+      "images": [
+        "/images/products/oleo-setophaga-ruticilla.jpeg"
+      ],
+      "description": "Pintura al óleo del ave Setophaga ruticilla. Una especie migratoria boreal que viaja hacia el sur en invierno.",
+      "details": [
+        "Técnica: Óleo sobre lienzo",
+        "Dimensiones: 20x20 cm",
+        "Obra original"
+      ],
+      "isNew": true,
+      "isOneSize": true,
+      "hasSizes": false
+    },
+    {
+      "id": "acrilico-piaya-cayana",
+      "name": "Acrílico sobre lienzo - Piaya Cayana",
+      "price": 250000,
+      "formattedPrice": "$ 250.000",
+      "category": "arte",
+      "subcategory": "acrilico",
+      "images": [
+        "/images/products/acrilico-piaya-cayana.jpeg"
+      ],
+      "description": "El cuco ardilla (Piaya cayana), conocido localmente como soledad, es un ave estilizada que habita en bordes de bosques.",
+      "details": [
+        "Técnica: Acrílico sobre lienzo",
+        "Dimensiones: 30 x 40 cm",
+        "Con marco en pino",
+        "Obra original"
+      ],
+      "isNew": true,
+      "isOneSize": true,
+      "hasSizes": false
+    },
+    {
+      "id": "canasto-tejido-sencillo",
+      "name": "Canasto Tejido Sencillo en Iraca",
+      "price": 65000,
+      "formattedPrice": "$ 65.000",
+      "category": "hogar",
+      "subcategory": "canastos",
+      "images": [
+        "/images/products/canasto-tejido-sencillo.jpeg"
+      ],
+      "description": "Canasto tejido sencillo en Iraca con tejido de colores tierra en fique.",
+      "details": [
+        "Dimensiones: 27 cm de alto x 25 cm de ancho",
+        "Material: Iraca y fique",
+        "Hecho a mano"
+      ],
+      "isNew": true,
+      "isOneSize": true,
+      "hasSizes": false
+    },
+    {
+      "id": "canasto-de-mano-iraca",
+      "name": "Canasto de Mano en Iraca",
+      "price": 60000,
+      "formattedPrice": "$ 60.000",
+      "category": "hogar",
+      "subcategory": "canastos",
+      "images": [
+        "/images/products/canasto-de-mano.jpeg"
+      ],
+      "description": "Hermosa pieza de arte elaborada en tejido en Iraca.",
+      "details": [
+        "Material: Iraca",
+        "Hecho a mano"
+      ],
+      "isNew": true,
+      "isOneSize": true,
+      "hasSizes": false
+    },
+    {
+      "id": "chaqueta-denim-rigido",
+      "name": "Chaqueta en Denim Rígido",
+      "price": 160000,
+      "formattedPrice": "$ 160.000",
+      "category": "mujer",
+      "images": [
+        "/images/products/chaqueta-denim-1.jpeg",
+        "/images/products/chaqueta-denim-2.jpeg",
+        "/images/products/chaqueta-denim-3.jpeg",
+        "/images/products/chaqueta-denim-4.jpeg",
+        "/images/products/chaqueta-denim-5.jpeg"
+      ],
+      "description": "Chaqueta en denim rígido intervenida a mano.",
+      "details": [
+        "Material: Denim rígido",
+        "Técnica: Pintura acrílico de tela con pincel",
+        "Talla: M",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "M"
+      ]
+    },
+    {
+      "id": "vestido-reina-naturaleza",
+      "name": "Vestido Reina de la Naturaleza",
+      "price": 360000,
+      "formattedPrice": "$ 360.000",
+      "category": "mujer",
+      "subcategory": "vestidos",
+      "images": [
+        "/images/products/vestido-reina-naturaleza-1.jpeg",
+        "/images/products/vestido-reina-naturaleza-2.jpeg",
+        "/images/products/vestido-reina-naturaleza-3.jpeg"
+      ],
+      "description": "Vestido en Lino Olán con diseño \"Reina de la naturaleza\".",
+      "details": [
+        "Material: Lino Olán con forro interno",
+        "Escote: Cuadrado",
+        "Corte: Princesa",
+        "Talla: L",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "L"
+      ]
+    },
+    {
+      "id": "vestido-guacamayas",
+      "name": "Vestido Guacamayas",
+      "price": 250000,
+      "formattedPrice": "$ 250.000",
+      "category": "mujer",
+      "subcategory": "vestidos",
+      "images": [
+        "/images/products/vestido-guacamayas-3.jpg",
+        "/images/products/vestido-guacamayas-1.jpg",
+        "/images/products/vestido-guacamayas-2.jpg"
+      ],
+      "description": "Vestido en lino olán con guacamayas pintadas a mano.",
+      "details": [
+        "Técnica: Acriltex sobre Lino Olán",
+        "Talla: L (Pieza única)",
+        "Composición: 100% Lino",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": true,
+      "hasSizes": true,
+      "isSold": true
+    },
+    {
+      "id": "blusa-lazo-corta",
+      "name": "Blusa Lazo Corta",
+      "price": 150000,
+      "formattedPrice": "$ 150.000",
+      "category": "mujer",
+      "subcategory": "blusas",
+      "images": [
+        "/images/products/blusa-lazo-corta-1.jpg",
+        "/images/products/blusa-lazo-corta-2.jpg"
+      ],
+      "description": "Blusa corta en lino olán con colibrí pintado a mano.",
+      "details": [
+        "Técnica: Acriltex sobre Lino Olán",
+        "Color: Blanco",
+        "Talla: Única",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": true,
+      "hasSizes": true,
+      "isSold": true
+    },
+    {
+      "id": "pavito-migratorio",
+      "name": "Pavito Migratorio",
+      "price": 120000,
+      "formattedPrice": "$ 120.000",
+      "category": "arte",
+      "subcategory": "oleo",
+      "images": [
+        "/images/products/pavito-migratorio.jpg"
+      ],
+      "description": "Obra original en óleo sobre lienzo.",
+      "details": [
+        "Técnica: Óleo sobre lienzo",
+        "Dimensiones: 10 x 10 cm",
+        "Pieza original única",
+        "Artista: Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": false
+    },
+    {
+      "id": "canasto-en-iraca",
+      "name": "Canasto en Iraca",
+      "price": 60000,
+      "formattedPrice": "$ 60.000",
+      "category": "hogar",
+      "subcategory": "canastos",
+      "images": [
+        "/images/products/canasto-iraca-1.jpg",
+        "/images/products/canasto-iraca-2.jpg"
+      ],
+      "description": "Canasto artesanal de Iraca intervenido con flores.",
+      "details": [
+        "Material: Palma de Iraca",
+        "Origen: Comunidad Yukuna",
+        "Intervención: Adriana Barrera",
+        "Pieza única"
+      ],
+      "isNew": true,
+      "isOneSize": true,
+      "hasSizes": false
+    },
+    {
+      "id": "cuadro-de-colibri",
+      "name": "Cuadro de Colibrí",
+      "price": 120000,
+      "formattedPrice": "$ 120.000",
+      "category": "arte",
+      "subcategory": "acrilico",
+      "images": [
+        "/images/products/1.jpg"
+      ],
+      "description": "Pintura acrílica sobre lienzo profesional.",
+      "details": [
+        "Dimensiones: 30cm x 30cm",
+        "Técnica: Acrílico sobre lienzo",
+        "Obra original firmada",
+        "Listo para colgar"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": false
+    },
+    {
+      "id": "obra-original-vuelo-en-azul",
+      "name": "Obra Original \"Vuelo en Azul\"",
+      "price": 380,
+      "formattedPrice": "€ 380",
+      "category": "mujer",
+      "images": [
+        "/images/products/8.jpeg"
+      ],
+      "description": "Obra original en acrílico texturizado.",
+      "details": [
+        "Técnica: Acrílico texturizado",
+        "Dimensiones: 25cm x 25cm",
+        "Autenticidad garantizada",
+        "Artista: Adriana Barrera"
+      ],
+      "isNew": false,
+      "isOneSize": false,
+      "hasSizes": false,
+      "isSold": true
+    },
+    {
+      "id": "bluson-brisa-verde-pistacho",
+      "name": "Blusón Brisa Verde Pistacho",
+      "price": 150000,
+      "formattedPrice": "$ 150.000",
+      "category": "mujer",
+      "subcategory": "blusas",
+      "images": [
+        "/images/products/bluson-brisa.jpg"
+      ],
+      "description": "Blusón Verde en Lino Olán con Manga larga.",
+      "details": [
+        "Técnica: Acrílico sobre tela",
+        "Talla: XL",
+        "Pieza única",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "XL"
+      ],
+      "isSold": true
+    },
+    {
+      "id": "bluson-romantica",
+      "name": "Blusón romántica",
+      "price": 150000,
+      "formattedPrice": "$ 150.000",
+      "category": "mujer",
+      "subcategory": "blusas",
+      "images": [
+        "/images/products/blusa-romantixa.jpg"
+      ],
+      "description": "Blusón en Lino Olán Color Blanco. Inspirada en los jardines y la danza de los colibríes.",
+      "details": [
+        "Mezcla de tejido y pintura",
+        "Diseño único",
+        "Talla: S",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "S"
+      ],
+      "isSold": true
+    },
+    {
+      "id": "tunica-mariposa-endemica",
+      "name": "Túnica Mariposa Endémica",
+      "price": 250000,
+      "formattedPrice": "$ 250.000",
+      "category": "mujer",
+      "subcategory": "vestidos",
+      "images": [
+        "/images/products/tunica-mariposa-1.jpg",
+        "/images/products/tunica-mariposa-2.jpg",
+        "/images/products/tunica-mariposa-3.jpg",
+        "/images/products/tunica-mariposa-4.jpg"
+      ],
+      "description": "Túnica corta en Lino Olán Color Blanco. Esta hermosa creación nace en la inspiración de color y movimiento que presenta la mariposa endémica de Santander.",
+      "details": [
+        "Tejido en hilo técnica croché en cuello, manga y borde",
+        "Técnica: Pintura en acrílico sobre tela, pincel",
+        "Talla: L",
+        "Pieza Única"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "isSold": true
+    },
+    {
+      "id": "encuentro",
+      "name": "Encuentro",
+      "price": 180000,
+      "formattedPrice": "$ 180.000",
+      "category": "mujer",
+      "subcategory": "vestidos",
+      "images": [
+        "/images/products/encuentro-1.jpg",
+        "/images/products/encuentro-2.jpg"
+      ],
+      "description": "Túnica corta con tejido en cuello manga y borde inferior. Inspirado en el cortejo de una pareja de colibríes macho y hembra en perfecta sincronía. Con forro en chalis.",
+      "details": [
+        "Material: Lino Olán",
+        "Talla: M",
+        "Forro en chalis"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "M"
+      ]
+    },
+    {
+      "id": "pantalon-en-lino-olan",
+      "name": "Pantalón en lino Olán",
+      "price": 150000,
+      "formattedPrice": "$ 150.000",
+      "category": "mujer",
+      "subcategory": "pantalones",
+      "images": [
+        "/images/products/pantalon-lino-olan.png"
+      ],
+      "description": "Pantalón de lino olán con diseño exclusivo pintado a mano.",
+      "details": [
+        "Material: Lino Olán",
+        "Talla: S",
+        "Diseño exclusivo",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "S"
+      ],
+      "isSold": true
+    },
+    {
+      "id": "blusa-lazo-corta-2",
+      "name": "Blusa lazo (corta)",
+      "price": 150000,
+      "formattedPrice": "$ 150.000",
+      "category": "mujer",
+      "subcategory": "blusas",
+      "images": [
+        "/images/products/blusa-lazo-corta-nueva.jpeg"
+      ],
+      "description": "Blusa corta de lino olán con detalle de lazo, pintada a mano.",
+      "details": [
+        "Material: Lino Olán",
+        "Talla: Única",
+        "Detalle de lazo frontal",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": true,
+      "hasSizes": true,
+      "isSold": true
+    },
+    {
+      "id": "conjunto-en-lino",
+      "name": "Conjunto en Lino",
+      "price": 280000,
+      "formattedPrice": "$ 280.000",
+      "category": "mujer",
+      "subcategory": "vestidos",
+      "images": [
+        "/images/products/conjunto-lino.jpeg"
+      ],
+      "description": "Elegante conjunto de lino compuesto por dos piezas pintadas a mano.",
+      "details": [
+        "Material: Lino de alta calidad",
+        "Talla: S",
+        "Conjunto de dos piezas",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "S"
+      ],
+      "isSold": true
+    },
+    {
+      "id": "vestido-guacamayo-azul",
+      "name": "Vestido Guacamayo Azul",
+      "price": 270000,
+      "formattedPrice": "$ 270.000",
+      "category": "mujer",
+      "subcategory": "vestidos",
+      "images": [
+        "/images/products/vestido-guacamayo-azul.jpeg"
+      ],
+      "description": "Inspirado en el esplendor de las guacamayas azules de Colombia y su majestuosidad como una representación viva de la belleza de nuestro ecosistema.",
+      "details": [
+        "Tela: Lino Olán color azul medianoche",
+        "Talla: M",
+        "Corte: Corte princesa",
+        "Técnica: Pintura acrílica de tela con pincel",
+        "Pieza única",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "M"
+      ]
+    },
+    {
+      "id": "vestido-largo-momotus",
+      "name": "Vestido Largo Momotus",
+      "price": 320000,
+      "formattedPrice": "$ 320.000",
+      "category": "mujer",
+      "subcategory": "vestidos",
+      "images": [
+        "/images/products/vestido-largo-azul-1.jpeg",
+        "/images/products/vestido-largo-azul-2.jpeg"
+      ],
+      "description": "Pintura inspirada en las aves de Santander como el momotus equatorialis. El color y la vida en los jardines de nuestro entorno.",
+      "details": [
+        "Tela: Lino Olán color azul medianoche",
+        "Talla: L",
+        "Técnica: Pintura acrílica de tela con pincel",
+        "Pieza única",
+        "Pintado a mano por Adriana Barrera"
+      ],
+      "isNew": true,
+      "isOneSize": false,
+      "hasSizes": true,
+      "availableSizes": [
+        "L"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "slug": "donde-comprar-ropa-y-vestidos-pintados-a-mano-san-gil-colombia",
+      "title": "Dónde comprar ropa y vestidos pintados a mano en San Gil y Colombia",
+      "seoTitle": "Dónde Comprar Ropa y Vestidos Pintados a Mano en San Gil",
+      "description": "Guía completa para comprar ropa para mujer y vestidos pintados a mano en San Gil, Santander y toda Colombia. Creaciones de autor con asesoría por WhatsApp.",
+      "keywords": "ropa san gil, vestidos san gil, donde se compra ropa, donde comprar vestidos para mujer en colombia, ropa para mujer, adriana barrera",
+      "category": "Guía de Compra · San Gil",
+      "publishedAt": "2026-12-05",
+      "readTime": "4 min de lectura",
+      "coverImage": "/images/products/vestido-reina-naturaleza-1.jpeg",
+      "coverAlt": "Vestido Reina de la Naturaleza pintado a mano en San Gil, Santander",
+      "quickAnswer": "Puedes comprar ropa y vestidos pintados a mano en San Gil, Santander directamente en el catálogo oficial de Adriana Barrera (adrianabarrera.com) o con asesoría inmediata por WhatsApp al +57 310 287 6527. Ofrecemos entregas en San Gil, envío gratis a Colombia por compras desde $300.000 COP y envíos internacionales.",
+      "sections": [
+        {
+          "heading": "Moda artesanal en San Gil: arte aplicado a la vida",
+          "paragraphs": [
+            "Si buscas ropa en San Gil que se aleje de la producción en serie, el taller de Adriana Barrera ofrece creaciones de autor intervenidas a mano alzada con pincel. Cada vestido, blusa o chaqueta en denim toma inspiración de la biodiversidad de Santander: guacamayas azules, colibríes, mariposas endémicas y el momotus equatorialis.",
+            "Al tratarse de piezas únicas pintadas sobre lino olán y algodón rígido, no existen dos prendas exactamente iguales. Puedes elegir diseños listos para entrega inmediata o consultar disponibilidad de tallas S, M, L y talla única directamente con el taller."
+          ]
+        },
+        {
+          "heading": "Qué prendas y piezas puedes adquirir en la boutique",
+          "paragraphs": [
+            "Nuestro catálogo combina ropa para mujer con piezas artesanales para el hogar y obras de arte en lienzo:"
+          ],
+          "table": {
+            "headers": [
+              "Categoría",
+              "Materiales principales",
+              "Rango de precios (COP)"
+            ],
+            "rows": [
+              [
+                "Vestidos para dama y de gala",
+                "Lino Olán con forro interno y corte princesa",
+                "$ 180.000 – $ 360.000"
+              ],
+              [
+                "Chaquetas en Denim",
+                "Denim rígido intervenido en acrílico textil",
+                "$ 160.000"
+              ],
+              [
+                "Blusas y Blusones",
+                "Lino Olán con detalles en croché y lazo",
+                "$ 150.000"
+              ],
+              [
+                "Canastos para el Hogar",
+                "Palma de Iraca, fique y croché hecho a mano",
+                "$ 60.000 – $ 90.000"
+              ],
+              [
+                "Galería de Arte",
+                "Óleo y acrílico sobre lienzo (con marco en pino)",
+                "$ 100.000 – $ 250.000"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Cómo comprar paso a paso desde San Gil o cualquier ciudad de Colombia",
+          "paragraphs": [
+            "Hemos simplificado el proceso para que recibas atención personalizada antes de pagar:"
+          ],
+          "bullets": [
+            "Explora las colecciones de Vestidos, Mujer, Hogar o Galería de Arte en la tienda en línea.",
+            "Revisa la guía de tallas (S, M, L) y la ficha técnica de cada prenda.",
+            "Haz clic en \"Pedir / Consultar por WhatsApp\" para confirmar disponibilidad inmediata y medidas exactas.",
+            "Coordina tu entrega en San Gil o tu envío nacional a Bogotá, Medellín, Bucaramanga, Cali o cualquier municipio de Colombia."
+          ]
+        }
+      ],
+      "relatedLinks": [
+        {
+          "label": "Ver Vestidos Pintados a Mano",
+          "to": "/categoria/vestidos"
+        },
+        {
+          "label": "Explorar Ropa para Mujer",
+          "to": "/categoria/mujer"
+        },
+        {
+          "label": "Ver Vestido Reina de la Naturaleza",
+          "to": "/producto/vestido-reina-naturaleza"
+        }
+      ],
+      "whatsappPrompt": "Hola Adriana, leí la guía de compra en San Gil y quiero consultar qué vestidos y prendas tienes disponibles hoy.",
+      "faqs": [
+        {
+          "question": "¿Dónde comprar vestidos para mujer pintados a mano en Colombia?",
+          "answer": "En www.adrianabarrera.com puedes comprar vestidos pintados a mano confeccionados en lino olán desde San Gil, Santander, con envíos asegurados a toda Colombia."
+        },
+        {
+          "question": "¿Tienen envío gratis en Colombia?",
+          "answer": "Sí, ofrecemos envío gratis en Colombia para compras superiores a $300.000 COP, y entregas coordinadas directamente en San Gil."
+        }
+      ]
+    },
+    {
+      "slug": "creaciones-de-autor-vestidos-elegantes-pintados-a-mano",
+      "title": "Creaciones de autor: vestidos elegantes para dama y piezas únicas",
+      "seoTitle": "Creaciones de Autor: Vestidos Elegantes Pintados a Mano",
+      "description": "Descubre por qué los vestidos elegantes para dama pintados a mano de Adriana Barrera son piezas únicas de moda artesanal en Colombia.",
+      "keywords": "creaciones de autor, vestidos elegantes para dama, largo de gala, tiendas de ropa aesthetic, vestidos pintados a mano colombia",
+      "category": "Creaciones de Autor",
+      "publishedAt": "2026-12-05",
+      "readTime": "4 min de lectura",
+      "coverImage": "/images/products/vestido-largo-azul-1.jpeg",
+      "coverAlt": "Vestido Largo Momotus pintado a mano - Creación de autor Adriana Barrera",
+      "quickAnswer": "Una creación de autor en moda artesanal combina patronaje femenino (como corte princesa y escote cuadrado en lino olán) con pintura original a pincel. Piezas como el Vestido Largo Momotus ($320.000 COP) o el Vestido Reina de la Naturaleza ($360.000 COP) ofrecen elegancia irrepetible para eventos de día, celebraciones y ocasiones especiales.",
+      "sections": [
+        {
+          "heading": "Qué distingue a una creación de autor frente a la moda industrial",
+          "paragraphs": [
+            "En las tiendas de ropa convencionales, cientos de personas llevan exactamente el mismo estampado digital. En cambio, en una boutique de creaciones de autor cada trazo nace del pulso de la artista sobre la tela ya confeccionada.",
+            "En el taller de Adriana Barrera trabajamos sobre bases nobles como el Lino Olán azul medianoche o blanco natural, tejidos respirables ideales para el clima de Santander y eventos al aire libre."
+          ]
+        },
+        {
+          "heading": "Tres siluetas destacadas para eventos y ocasiones especiales",
+          "paragraphs": [
+            "Si buscas un vestido elegante para dama o una prenda protagonista para destacar con estética artística:"
+          ],
+          "bullets": [
+            "Vestido Reina de la Naturaleza (Talla L · $360.000 COP): confeccionado en Lino Olán con forro interno, escote cuadrado y corte princesa estilizado.",
+            "Vestido Largo Momotus (Talla L · $320.000 COP): vestido largo de caída fluida en lino olán azul medianoche, pintado con el ave momotus equatorialis.",
+            "Vestido Guacamayo Azul (Talla M · $270.000 COP): corte princesa en azul medianoche con pintura acrílica textil inspirada en las guacamayas colombianas.",
+            "Chaqueta en Denim Rígido (Talla M · $160.000 COP): ideal para elevar looks casuales o estéticos con arte wearable de alto contraste."
+          ]
+        }
+      ],
+      "relatedLinks": [
+        {
+          "label": "Ver Vestido Largo Momotus",
+          "to": "/producto/vestido-largo-momotus"
+        },
+        {
+          "label": "Ver Vestido Guacamayo Azul",
+          "to": "/producto/vestido-guacamayo-azul"
+        },
+        {
+          "label": "Ver Chaqueta en Denim Rígido",
+          "to": "/producto/chaqueta-denim-rigido"
+        }
+      ],
+      "whatsappPrompt": "Hola Adriana, me encantaron tus creaciones de autor y vestidos elegantes. ¿Me asesoras para elegir el ideal según mi talla y ocasión?",
+      "faqs": [
+        {
+          "question": "¿Se pueden usar estos vestidos para eventos elegantes o celebraciones de día?",
+          "answer": "Sí, el lino olán con corte princesa y caída larga ofrece un acabado sofisticado perfecto para matrimonios campestres, grados, celebraciones familiares y eventos culturales."
+        }
+      ]
+    },
+    {
+      "slug": "guia-cuidado-ropa-pintada-a-mano-lino-denim",
+      "title": "Cómo cuidar la ropa pintada a mano en lino olán y denim rígido",
+      "seoTitle": "Cómo Cuidar la Ropa Pintada a Mano: Guía de Lavado y Lino",
+      "description": "Aprende cómo lavar, secar y planchar tus vestidos y chaquetas pintadas a mano para conservar la pintura acrílica textil intacta por años.",
+      "keywords": "como lavar ropa pintada a mano, cuidado lino olan, pintura acrilica en tela, ropa artesanal colombia",
+      "category": "Técnica y Cuidados",
+      "publishedAt": "2026-12-05",
+      "readTime": "3 min de lectura",
+      "coverImage": "/images/products/chaqueta-denim-1.jpeg",
+      "coverAlt": "Chaqueta en denim rígido pintada a mano con acrílico textil",
+      "quickAnswer": "La pintura acrílica profesional para tela es permanente y resistente al agua una vez curada. Para conservar tus prendas de lino olán y denim como el primer día, lávalas a mano con agua fría y jabón suave, sécalas a la sombra y plánchalas por el reverso a temperatura media.",
+      "sections": [
+        {
+          "heading": "Por qué no se borra la pintura de nuestras prendas",
+          "paragraphs": [
+            "En Adriana Barrera utilizamos pigmentos acrílicos formulados específicamente para fibras textiles como el lino olán y el denim rígido. Cada pincelada penetra la trama del tejido y se fija mediante un proceso de sellado térmico para resistir el uso cotidiano."
+          ]
+        },
+        {
+          "heading": "Protocolo recomendado de lavado y conservación",
+          "paragraphs": [
+            "Sigue esta tabla sencilla para alargar la vida útil tanto del lino como del arte pintado:"
+          ],
+          "table": {
+            "headers": [
+              "Paso",
+              "Recomendación",
+              "Qué evitar"
+            ],
+            "rows": [
+              [
+                "Lavado",
+                "A mano con agua fría y jabón neutro suave",
+                "No usar blanqueadores, cloro ni cepillos duros sobre la pintura"
+              ],
+              [
+                "Secado",
+                "Colgar en gancho a la sombra y al aire libre",
+                "No usar secadora de calor alto"
+              ],
+              [
+                "Planchado",
+                "Planchar por el revés a temperatura media o con paño protector",
+                "No apoyar la plancha directamente sobre el acrílico"
+              ],
+              [
+                "Almacenamiento",
+                "Guardar colgada en clóset ventilado",
+                "Evitar doblar bruscamente sobre trazos gruesos"
+              ]
+            ]
+          }
+        }
+      ],
+      "relatedLinks": [
+        {
+          "label": "Explorar Colección Mujer",
+          "to": "/categoria/mujer"
+        },
+        {
+          "label": "Ver Novedades del Taller",
+          "to": "/categoria/novedades"
+        }
+      ],
+      "whatsappPrompt": "Hola Adriana, tengo una consulta sobre el cuidado de una prenda pintada a mano o quiero encargar una pieza.",
+      "faqs": [
+        {
+          "question": "¿La pintura acrílica textil se cuartea o destiñe con el lavado?",
+          "answer": "No. Al usar acrílico especializado para tela y seguir el lavado a mano con agua fría y secado a la sombra, los colores mantienen su intensidad durante años."
+        }
+      ]
+    }
+  ]
+}
