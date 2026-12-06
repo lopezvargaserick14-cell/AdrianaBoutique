@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:36:31.352Z",
+  "generatedAt": "2026-12-06T18:00:05.794Z",
   "products": [
     {
       "id": "vestido-largo-corte-princesa-arena",
@@ -104,8 +104,8 @@
     {
       "id": "vestido-lino-olan-bordado",
       "name": "Vestido en Lino Olán Bordado",
-      "price": 0,
-      "formattedPrice": "Consultar por WhatsApp",
+      "price": 250000,
+      "formattedPrice": "$ 250.000",
       "category": "mujer",
       "subcategory": "vestidos",
       "images": [

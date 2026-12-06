@@ -83,8 +83,8 @@ export const PRODUCTS: Product[] = [
   {
     id: 'vestido-lino-olan-bordado',
     name: 'Vestido en Lino Olán Bordado',
-    price: 0,
-    formattedPrice: 'Consultar por WhatsApp',
+    price: 250000,
+    formattedPrice: '$ 250.000',
     category: 'mujer',
     subcategory: 'vestidos',
     images: [
