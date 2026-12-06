@@ -17,6 +17,24 @@ export interface Product {
 
 export const PRODUCTS: Product[] = [
   {
+    id: 'vestido-verde-oliva-mariposa',
+    name: 'Vestido Verde Oliva — Mariposa Eurema',
+    price: 350000,
+    formattedPrice: '$ 350.000',
+    category: 'mujer',
+    subcategory: 'vestidos',
+    images: [
+      '/images/products/vestido-verde-oliva-1.jpeg',
+      '/images/products/vestido-verde-oliva-2.jpeg',
+      '/images/products/vestido-verde-oliva-3.jpeg'
+    ],
+    description: 'Vestido verde oliva confeccionado en Lino Olán y pintado a mano con acrílico de tela y pincel en San Gil, Santander. Inspirado en la mariposa Eurema hecabe y en el movimiento y fluidez de su vuelo en similitud a la energía femenina.',
+    details: ['Material: Lino Olán color verde oliva', 'Inspiración: Mariposa Eurema hecabe', 'Técnica: Pintura acrílica de tela con pincel', 'Pintado a mano por Adriana Barrera'],
+    isNew: true,
+    isOneSize: false,
+    hasSizes: false
+  },
+  {
     id: 'vestido-largo-corte-princesa-arena',
     name: 'Vestido Largo Corte Princesa Arena',
     price: 350000,
