@@ -65,14 +65,6 @@ export default function ProductCard({ product, onQuickView }: ProductCardProps) 
         <span className={`text-[13px] tracking-widest ${product.isSold ? 'text-red-700 font-semibold uppercase' : 'text-[#8B6914] font-medium'}`}>
           {product.isSold ? 'Vendido' : product.formattedPrice}
         </span>
-        
-        <div className="mt-3 flex flex-col gap-1">
-          {product.details.slice(0, 2).map((detail, idx) => (
-            <span key={idx} className="text-[9px] text-gray-400 uppercase tracking-widest font-light">
-              {detail}
-            </span>
-          ))}
-        </div>
       </div>
     </motion.div>
   );

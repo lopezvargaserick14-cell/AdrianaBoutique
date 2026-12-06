@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:18:26.586Z",
+  "generatedAt": "2026-12-06T18:26:56.553Z",
   "products": [
     {
       "id": "vestido-verde-oliva-mariposa",
@@ -156,7 +156,7 @@
       "category": "hogar",
       "subcategory": "canastos",
       "images": [
-        "/images/products/canasto-doble-tejido.jpeg"
+        "/images/products/canasto-tejido-sencillo.jpeg"
       ],
       "description": "Canasto en doble tejido en Iraca con zócalo en croché color celeste y borlas de colores.",
       "details": [
@@ -176,9 +176,9 @@
       "category": "arte",
       "subcategory": "oleo",
       "images": [
-        "/images/products/oleo-setophaga-ruticilla.jpeg"
+        "/images/products/canasto-de-mano.jpeg"
       ],
-      "description": "Pintura al óleo del ave Setophaga ruticilla. Una especie migratoria boreal que viaja hacia el sur en invierno.",
+      "description": "Pintura al óleo del ave Setophaga ruticilla (Pavito Migratorio). Una especie migratoria boreal que viaja hacia el sur en invierno.",
       "details": [
         "Técnica: Óleo sobre lienzo",
         "Dimensiones: 20x20 cm",
@@ -217,7 +217,7 @@
       "category": "hogar",
       "subcategory": "canastos",
       "images": [
-        "/images/products/canasto-tejido-sencillo.jpeg"
+        "/images/products/oleo-setophaga-ruticilla.jpeg"
       ],
       "description": "Canasto tejido sencillo en Iraca con tejido de colores tierra en fique.",
       "details": [
@@ -237,7 +237,7 @@
       "category": "hogar",
       "subcategory": "canastos",
       "images": [
-        "/images/products/canasto-de-mano.jpeg"
+        "/images/products/canasto-doble-tejido.jpeg"
       ],
       "description": "Hermosa pieza de arte elaborada en tejido en Iraca.",
       "details": [
@@ -295,7 +295,7 @@
         "Talla: L",
         "Pintado a mano por Adriana Barrera"
       ],
-      "isNew": true,
+      "isNew": false,
       "isOneSize": false,
       "hasSizes": true,
       "availableSizes": [
@@ -398,14 +398,14 @@
       "price": 120000,
       "formattedPrice": "$ 120.000",
       "category": "arte",
-      "subcategory": "acrilico",
+      "subcategory": "oleo",
       "images": [
         "/images/products/1.jpg"
       ],
-      "description": "Pintura acrílica sobre lienzo profesional.",
+      "description": "Pintura al óleo sobre lienzo profesional.",
       "details": [
         "Dimensiones: 30cm x 30cm",
-        "Técnica: Acrílico sobre lienzo",
+        "Técnica: Óleo sobre lienzo",
         "Obra original firmada",
         "Listo para colgar"
       ],
@@ -526,7 +526,7 @@
         "Talla: M",
         "Forro en chalis"
       ],
-      "isNew": true,
+      "isNew": false,
       "isOneSize": false,
       "hasSizes": true,
       "availableSizes": [
@@ -624,7 +624,7 @@
         "Pieza única",
         "Pintado a mano por Adriana Barrera"
       ],
-      "isNew": true,
+      "isNew": false,
       "isOneSize": false,
       "hasSizes": true,
       "availableSizes": [
@@ -650,7 +650,7 @@
         "Pieza única",
         "Pintado a mano por Adriana Barrera"
       ],
-      "isNew": true,
+      "isNew": false,
       "isOneSize": false,
       "hasSizes": true,
       "availableSizes": [

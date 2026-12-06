@@ -124,7 +124,7 @@ export const PRODUCTS: Product[] = [
     formattedPrice: '$ 90.000',
     category: 'hogar',
     subcategory: 'canastos',
-    images: ['/images/products/canasto-doble-tejido.jpeg'],
+    images: ['/images/products/canasto-tejido-sencillo.jpeg'],
     description: 'Canasto en doble tejido en Iraca con zócalo en croché color celeste y borlas de colores.',
     details: ['Dimensiones: 23 cm de alto x 26 cm de ancho', 'Material: Iraca y croché', 'Hecho a mano'],
     isNew: true,
@@ -138,8 +138,8 @@ export const PRODUCTS: Product[] = [
     formattedPrice: '$ 100.000',
     category: 'arte',
     subcategory: 'oleo',
-    images: ['/images/products/oleo-setophaga-ruticilla.jpeg'],
-    description: 'Pintura al óleo del ave Setophaga ruticilla. Una especie migratoria boreal que viaja hacia el sur en invierno.',
+    images: ['/images/products/canasto-de-mano.jpeg'],
+    description: 'Pintura al óleo del ave Setophaga ruticilla (Pavito Migratorio). Una especie migratoria boreal que viaja hacia el sur en invierno.',
     details: ['Técnica: Óleo sobre lienzo', 'Dimensiones: 20x20 cm', 'Obra original'],
     isNew: true,
     isOneSize: true,
@@ -166,7 +166,7 @@ export const PRODUCTS: Product[] = [
     formattedPrice: '$ 65.000',
     category: 'hogar',
     subcategory: 'canastos',
-    images: ['/images/products/canasto-tejido-sencillo.jpeg'],
+    images: ['/images/products/oleo-setophaga-ruticilla.jpeg'],
     description: 'Canasto tejido sencillo en Iraca con tejido de colores tierra en fique.',
     details: ['Dimensiones: 27 cm de alto x 25 cm de ancho', 'Material: Iraca y fique', 'Hecho a mano'],
     isNew: true,
@@ -180,7 +180,7 @@ export const PRODUCTS: Product[] = [
     formattedPrice: '$ 60.000',
     category: 'hogar',
     subcategory: 'canastos',
-    images: ['/images/products/canasto-de-mano.jpeg'],
+    images: ['/images/products/canasto-doble-tejido.jpeg'],
     description: 'Hermosa pieza de arte elaborada en tejido en Iraca.',
     details: ['Material: Iraca', 'Hecho a mano'],
     isNew: true,
@@ -221,7 +221,7 @@ export const PRODUCTS: Product[] = [
     ],
     description: 'Vestido en Lino Olán con diseño "Reina de la naturaleza".',
     details: ['Material: Lino Olán con forro interno', 'Escote: Cuadrado', 'Corte: Princesa', 'Talla: L', 'Pintado a mano por Adriana Barrera'],
-    isNew: true,
+    isNew: false,
     isOneSize: false,
     hasSizes: true,
     availableSizes: ['L']
@@ -302,12 +302,12 @@ export const PRODUCTS: Product[] = [
     price: 120000,
     formattedPrice: '$ 120.000',
     category: 'arte',
-    subcategory: 'acrilico',
+    subcategory: 'oleo',
     images: [
       '/images/products/1.jpg'
     ],
-    description: 'Pintura acrílica sobre lienzo profesional.',
-    details: ['Dimensiones: 30cm x 30cm', 'Técnica: Acrílico sobre lienzo', 'Obra original firmada', 'Listo para colgar'],
+    description: 'Pintura al óleo sobre lienzo profesional.',
+    details: ['Dimensiones: 30cm x 30cm', 'Técnica: Óleo sobre lienzo', 'Obra original firmada', 'Listo para colgar'],
     isNew: true,
     isOneSize: false,
     hasSizes: false
@@ -397,7 +397,7 @@ export const PRODUCTS: Product[] = [
     ],
     description: 'Túnica corta con tejido en cuello manga y borde inferior. Inspirado en el cortejo de una pareja de colibríes macho y hembra en perfecta sincronía. Con forro en chalis.',
     details: ['Material: Lino Olán', 'Talla: M', 'Forro en chalis'],
-    isNew: true,
+    isNew: false,
     isOneSize: false,
     hasSizes: true,
     availableSizes: ['M']
@@ -474,7 +474,7 @@ export const PRODUCTS: Product[] = [
       'Pieza única',
       'Pintado a mano por Adriana Barrera'
     ],
-    isNew: true,
+    isNew: false,
     isOneSize: false,
     hasSizes: true,
     availableSizes: ['M']
@@ -498,7 +498,7 @@ export const PRODUCTS: Product[] = [
       'Pieza única',
       'Pintado a mano por Adriana Barrera'
     ],
-    isNew: true,
+    isNew: false,
     isOneSize: false,
     hasSizes: true,
     availableSizes: ['L']
